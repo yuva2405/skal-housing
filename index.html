@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skal Housing and Infrastructure Private Limited - Company Profile</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #28a745;
+            transform: translateY(-20px);
+            opacity: 0;
+            animation: slideDown 0.8s ease-out 0.2s forwards;
+        }
+        @keyframes slideDown {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        .logo {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 10px;
+            transition: transform 0.3s ease;
+        }
+        .logo:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+        h1 {
+            color: #28a745;
+            margin: 0;
+            font-size: 2.5em;
+            transition: color 0.3s ease;
+        }
+        h1:hover {
+            color: #1e7e34;
+        }
+        .tagline {
+            color: #666;
+            font-style: italic;
+            margin-top: 5px;
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-out 0.6s forwards;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        section {
+            margin: 40px 0;
+        }
+        h2 {
+            color: #28a745;
+            border-bottom: 1px solid #28a745;
+            padding-bottom: 10px;
+            font-size: 1.8em;
+            position: relative;
+        }
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #1e7e34;
+            transition: width 0.5s ease;
+        }
+        h2:hover::after {
+            width: 100%;
+        }
+        .about ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .about li {
+            margin-bottom: 10px;
+            text-align: justify;
+            opacity: 0;
+            transform: translateX(-30px);
+            animation: slideInLeft 0.6s ease-out forwards;
+        }
+        .about li:nth-child(1) { animation-delay: 0.8s; }
+        .about li:nth-child(2) { animation-delay: 1.0s; }
+        .about li:nth-child(3) { animation-delay: 1.2s; }
+        .about li:nth-child(4) { animation-delay: 1.4s; }
+        .about li:nth-child(5) { animation-delay: 1.6s; }
+        .about li:nth-child(6) { animation-delay: 1.8s; }
+        @keyframes slideInLeft {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        .contact {
+            background-color: #e9ecef;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            transform: scale(0.95);
+            opacity: 0;
+            animation: scaleIn 0.8s ease-out 2s forwards;
+        }
+        @keyframes scaleIn {
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        .contact h3 {
+            color: #28a745;
+            margin-top: 0;
+        }
+        .address {
+            font-size: 1.1em;
+            margin: 10px 0;
+            transition: color 0.3s ease;
+        }
+        .address:hover {
+            color: #28a745;
+        }
+        .mobile, .email {
+            font-size: 1.2em;
+            margin: 10px 0;
+            color: #28a745;
+            transition: transform 0.3s ease;
+        }
+        .mobile:hover, .email:hover {
+            transform: translateY(-2px);
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .logo {
+                max-width: 150px;
+            }
+            .about li {
+                font-size: 0.95em;
+            }
+            /* Reduce animation delays on mobile for faster load */
+            .about li:nth-child(1) { animation-delay: 0.4s; }
+            .about li:nth-child(2) { animation-delay: 0.5s; }
+            .about li:nth-child(3) { animation-delay: 0.6s; }
+            .about li:nth-child(4) { animation-delay: 0.7s; }
+            .about li:nth-child(5) { animation-delay: 0.8s; }
+            .about li:nth-child(6) { animation-delay: 0.9s; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="skallogo.png" alt="Skal Housing Logo" class="logo"> <!-- Replace 'logo.png' with the actual logo file path or base64 if embedded -->
+            <h1>Skal Housing and Infrastructure Private Limited</h1>
+            <p class="tagline">It's all about trust</p>
+        </header>
+
+        <section class="about">
+            <h2>About the Company</h2>
+            <ul>
+                <li>Skal Housing and infrastructure Private limited was formed from its parent company- AEC Promag Consultancy Private Limited- in 2014, encompassing all the on-going business in the Tamil Nadu region at that time.</li>
+                <li>They were key players in the Project Management Consulting Domain offering professional advice and support in the areas of Project Planning, Scheduling, Quality control and Quantity surveying.</li>
+                <li>The company has served a large client base both in the Private Sector and in the Public Sector. Their portfolio includes hotels, commercial complexes, IT buildings, residential apartments, malls and senior citizens homes.</li>
+                <li>Their key clients in the Private sector include AG Hospitalities Private Limited, Brigade Enterprises, Hallmark infrastructure Private limited and Arihant Foundations. Their key clients in the Public sector include Army Welfare Housing Organisation, Madras University etc.</li>
+                <li>The company is spearheaded by Mr. V. Kalyanaraman, a well-known figure in the Property Development Space and has to his credit iconic projects like Spencer Plaza and Olympia Technology Park.</li>
+                <li>Currently, the company is in a state of sabbatical on account of the promoters' superannuation. The promoters are looking to hand-over the company to suitable successors. The company is free of any liability, statutory, financial and legal.</li>
+            </ul>
+        </section>
+
+        <section class="contact">
+            <h2>Contact Details</h2>
+            <div class="address">
+                <strong>Address:</strong><br>
+                No.27/30, Anjugam Nagar,<br>
+                1st Street, Jafferkhanpet, Ashok Nagar,<br>
+                Chennai, 600083, Tamil Nadu, India
+            </div>
+            <div class="mobile">
+                <strong>Mobile:</strong> +91 99401 01130
+            </div>
+            <div class="email">
+                <strong>Email:</strong> kalyanaraman53@gmail.com
+            </div>
+        </section>
+    </div>
+</body>
+</html>
